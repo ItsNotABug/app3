@@ -1,0 +1,64 @@
+# Aider ignore file
+# Files and directories that Aider should not modify
+
+# Dependencies
+**/node_modules/
+**/vendor/
+api/bootstrap/cache/
+**/composer.lock
+**/package-lock.json
+
+# Build outputs  
+**/dist/
+**/build/
+api/public/build/
+api/public/hot
+
+# Logs and temp files
+**/*.log
+**/storage/logs/
+**/storage/framework/
+**/storage/app/
+**/.DS_Store
+**/Thumbs.db
+**/*.tmp
+
+# IDE and editor files
+**/.vscode/
+**/.idea/
+**/.sublime-*
+**/*.swp
+**/*.swo
+
+# OS files
+**/.DS_Store
+**/Thumbs.db
+**/*.tmp
+
+# Git
+**/.git/
+
+# Test outputs
+**/coverage/
+**/.nyc_output/
+**/phpunit.xml
+
+# Environment files
+**/.env
+**/.env.*
+!**/.env.example
+
+# Cache directories
+**/.cache/
+**/storage/framework/cache/
+**/storage/framework/sessions/
+**/storage/framework/views/
+
+# Generated files
+**/public/css/
+**/public/js/
+**/public/mix-manifest.json
+
+# Database files
+**/*.sqlite
+**/*.db

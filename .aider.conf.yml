@@ -1,0 +1,54 @@
+# Aider Configuration
+# https://aider.chat/docs/config.html
+
+# Model Configuration
+model: gpt-4o
+# Alternative models:
+# model: claude-3-5-sonnet-20241022
+# model: gpt-3.5-turbo
+
+# Repository Settings
+auto-commits: true
+dirty-commits: true
+auto-lint: true
+
+# File Handling
+gitignore: true
+show-diffs: true
+
+# Editor Settings
+editor-model: gpt-4o-mini
+editor-edit-format: whole
+
+# Chat Settings
+chat-language: en
+stream: true
+
+# Map Settings
+map-tokens: 1024
+
+# Test Settings
+test-cmd: |
+  # Run tests for each component
+  cd api && composer test
+  cd ../frontend-dashboard && npm test
+  cd ../frontend-login && npm test  
+  cd ../frontend-register && npm test
+
+# Lint Settings
+lint-cmd: |
+  # Lint each component
+  cd api && ./vendor/bin/pint --test
+  cd ../frontend-dashboard && npm run lint
+  cd ../frontend-login && npm run lint
+  cd ../frontend-register && npm run lint
+
+# Watch patterns for relevant files
+watch-files:
+  - "api/**/*.php"
+  - "frontend-*/**/*.vue"
+  - "frontend-*/**/*.ts"
+  - "frontend-*/**/*.js"
+  - "marketing-site/**/*.html"
+  - "marketing-site/**/*.css"
+  - "marketing-site/**/*.js"
